@@ -736,6 +736,10 @@ textarea {
   min-height: clamp(539px, calc(539px + (100vw - 1440px) * 0.235), 652px);
 }
 
+.split__media.impact__media img {
+  object-position: center top;
+}
+
 /* ==========================================================================
    Services
    ========================================================================== */
@@ -784,6 +788,7 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 50% 10%;
 }
 
 .values__card {
@@ -1966,7 +1971,11 @@ a.info-card__line:hover {
   }
 
   .hero__bg img {
-    object-position: 40% center;
+    object-position: 25% center;
+  }
+
+  .values__bg {
+    object-position: 60% 10%;
   }
 
   .hero__lead {
